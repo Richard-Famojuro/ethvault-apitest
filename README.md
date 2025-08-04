@@ -56,29 +56,29 @@ ethvault/
 │── styles/               # Global styles
 └── sever/                # Backend
 ```
-👨‍💻 Developer Test Contribution — Richard Famojuro
+## Developer Test Contribution — Richard Famojuro
 As part of the EthVault Blockchain Developer Test, I implemented a custom API route that integrates with a live Ethereum smart contract.
 
-🔧 Feature Built
+## Feature Built
 API Route: /api/tedapitest
 
 Functionality: Fetches metadata from the USDT smart contract (Ethereum Mainnet)
 
 Tech Used: ethers.js, Next.js, Infura RPC
 
-📦 What It Returns
+## What It Returns
 Token name
 
 Token symbol
 
 Total supply (formatted in USDT)
 
-📂 Code Location
+## Code Location
 bash
 Copy
 Edit
 app/api/tedapitest/route.ts
-▶️ How to Test It
+## How to Test It
 Run the development server:
 
 bash
@@ -93,7 +93,7 @@ Edit
 http://localhost:3000/api/tedapitest
 Check your terminal console — the USDT contract data will be logged.
 
-🚀 How to Push the Updated README to GitHub
+## How to Push the Updated README to GitHub
 Save the file as README.md.
 
 Open your terminal and run:
